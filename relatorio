@@ -1,0 +1,15 @@
+Neste projeto eu usei a API pública JSONPlaceholder, que é usada para testes. Usei o endpoint /posts.
+
+Métodos usados:
+Método	Para quê
+GET	Buscar dados da API
+POST	Enviar dados para a API
+
+
+Quando clico no botão Carregar dados, o JavaScript faz uma requisição GET e mostra os primeiros itens.
+
+Quando clico em Enviar dado, é feito um POST com um conteúdo simples, e a resposta aparece na tela.
+
+Também coloquei tratamento de erro com try/catch caso a requisição falhe.
+
+A aplicação mostra dados da API e envia informações, exibindo tudo na página.
